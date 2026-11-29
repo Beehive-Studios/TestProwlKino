@@ -1,3 +1,3 @@
 # ProwlKino
 
-Prowl Cinemachine-inspired camera driver
+Prowl Cinemachine-inspired camera driver. Currently in alpha.

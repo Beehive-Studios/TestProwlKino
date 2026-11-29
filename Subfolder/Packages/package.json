@@ -1,0 +1,9 @@
+{
+  "name": "com.beehive.prowlkino",
+  "displayName": "ProwlKino",
+  "version": "0.1.0",
+  "description": "Prowl Cinemachine-inspired camera driver",
+  "author": {
+    "name": "Beehive"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Beehive.Prowlkino",
+  "references": [
+
+  ],
+  "includePlatforms": [
+
+  ],
+  "excludePlatforms": [
+
+  ],
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "overrideReferences": false,
+  "precompiledReferences": [
+
+  ],
+  "defineConstraints": [
+
+  ],
+  "noEngineReferences": false
+}

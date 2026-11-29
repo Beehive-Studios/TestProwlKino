@@ -1,0 +1,22 @@
+{
+  "name": "Beehive.Prowlkino.Editor",
+  "references": [
+    "Beehive.Prowlkino"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [
+
+  ],
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "overrideReferences": false,
+  "precompiledReferences": [
+
+  ],
+  "defineConstraints": [
+
+  ],
+  "noEngineReferences": false
+}
